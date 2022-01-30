@@ -1,2 +1,2 @@
 Welcome to the RIIDO wiki!
-https://accounts.google.com/AddSession/identifier?service=accountsettings&continue=https%3A%2F%2Fmyaccount.google.com%2F%3Ftab%3Dkk&ec=GAlAwAE&flowName=GlifWebSignIn&flowEntry=AddSession
+https://sites.google.com/view/riido/home?authuser=0
